@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+mesh/
+runs/
+*.zarr/
+*.zarr.render-recipe.json
+*.zarr.render.lock

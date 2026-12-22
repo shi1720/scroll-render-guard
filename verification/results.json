@@ -1,0 +1,15 @@
+{
+  "scope": "PHerc0139 w035, 5 \u00d7 256 \u00d7 256 at level 0",
+  "dtype": "|u1",
+  "original_level_0_sha256": "100851af9b95be26120cc5a7d4eec2200304ada44095474135c99b0bf0ab65b9",
+  "unguarded_flip_resume_level_0_sha256": "100851af9b95be26120cc5a7d4eec2200304ada44095474135c99b0bf0ab65b9",
+  "clean_flipped_level_0_sha256": "7577d3c43594cb34416c469f34fae9f3ecd70edecdc4c19cd6aefaa2978a2a3d",
+  "unguarded_partial_resume_level_0_sha256": "190d35ab6ae4ba3badc57ef2ddea841e98da8b68fe490cc8d13389597ca7901f",
+  "unguarded_partial_resume": "one flipped chunk mixed with three original chunks",
+  "guarded_resume_level_0_sha256": "100851af9b95be26120cc5a7d4eec2200304ada44095474135c99b0bf0ab65b9",
+  "samples_changed_by_clean_flip": 259958,
+  "total_samples": 327680,
+  "samples_changed_percent": 79.333,
+  "mismatched_resume": "refused with exit 2, four original chunks preserved",
+  "matching_resume": "recreated one removed level-0 chunk; all four match the original"
+}
